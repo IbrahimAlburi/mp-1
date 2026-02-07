@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Projects | Resume</title>
+    <link rel="stylesheet" type="text/css" href="index.css">
+</head>
+
+    <body>
+
+        <div id="page-wrapper">
+
+            <header>
+                <h1>Ibrahim's Resume</h1>
+                <p>An online website showing Ibrahim's projects, experience, and academics</p>
+            </header>
+
+            <div id="nav-main">
+
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="education.html">Education</a></li>
+                        <li><a href="experiences.html">Experience</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="certifications.html">Certifications</a></li>
+                        <li><a href="references.html">References</a></li>
+                    </ul>
+                </nav>
+
+                <main>
+
+                    <h2>Shape Smoothing</h2>
+
+                    <img src="All_Steps.png" alt="Shape smoothing">
+
+                    <p>
+                        This project demonstrates an algorithmic approach to smoothing hand-drawn shapes. The light gray line represents the original drawing. Step one exaggerates features
+                        using Dijkstra’s Algorithm. Red points highlight important corners detected using epsilon calculations. The final green layer applies corner cutting while preserving
+                        striking features, resulting in a smooth and visually pleasing shape.
+                    </p>
+                    <h2>JavaScript Calculator</h2>
+                    <div id="calculator">
+
+                        <input type="text" id="first-number" placeholder="First number">
+                        <input type="text" id="second-number" placeholder="Second number">
+
+                        <div id="calc-buttons">
+                            <button onclick="addition()">+</button>
+                            <button onclick="subtraction()">-</button>
+                            <button onclick="multiplication()">*</button>
+                            <button onclick="division()">/</button>
+                            <button onclick="power()">**</button>
+                            <button onclick="clearCalc()">Clear</button>
+                        </div>
+
+                        <h3 id="output"></h3>
+
+                    </div>
+                </main>
+            </div>
+
+            <footer>
+                <p>All rights reserved &#169; <a href="">Credits</a></p>
+            </footer>
+
+        </div>
+
+        <script src="calculator.js"></script>
+
+    </body>
+</html>
